@@ -12,170 +12,523 @@
       rel="stylesheet"
     />
   </head>
-
-  <body class=" bg-[#0f5c53] text-white">
+  <body class="bg-gray-100">
     <!-- Navbar -->
-    <header
-      class="container mx-auto px-6 py-6 flex items-center justify-between "
-    >
-      <!-- Logo -->
-      <div>
-        <img
-          src="./assets/images/Frame 24.png"
-          class="w-[10rem] h-[15] object-cover"
-          alt=""
-        />
-      </div>
-
-      <!-- Nav Links -->
-      <nav class="hidden md:flex gap-8 text-gray-200 text-sm">
-        <a href="#" class="hover:text-white">Features</a>
-        <a href="#" class="hover:text-white">Investors</a>
-        <a href="#" class="hover:text-white">Borrower</a>
-        <a href="#" class="hover:text-white">Process</a>
-        <a href="#" class="hover:text-white">Contact</a>
-      </nav>
-
-      <!-- Button -->
-      <button
-        class="bg-gray-200 text-[#0f5c53] px-5 py-2 rounded-full font-medium hover:bg-white transition"
+    <header class="bg-[#006F68] text-white py-12 px-[4rem]">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between py-6 px-8"
       >
-        Download App
-      </button>
+        <!-- logo  -->
+        <div>
+          <img
+            src="./assets/icons/Frame 24.png"
+            class="object-cover h-8 w-15"
+            alt=""
+          />
+        </div>
+
+        <nav class="hidden md:flex space-x-8 text-sm">
+          <a href="#" class="hover:text-gray-300">Features</a>
+          <a href="#" class="hover:text-gray-300">Investors</a>
+          <a href="#" class="hover:text-gray-300">Borrower</a>
+          <a href="#" class="hover:text-gray-300">Process</a>
+          <a href="#" class="hover:text-gray-300">Contact</a>
+        </nav>
+
+        <button
+          class="bg-white text-[#00A69C] px-4 py-3 rounded-xl text-sm font-medium"
+        >
+          Download App
+        </button>
+      </div>
     </header>
 
-    <!-- hero section  -->
-    <section
-      class="container mx-auto px-6 py-16 grid md:grid-cols-2 items-center gap-12"
-    >
-      <!-- Left Content -->
-      <div>
-        <span
-          class="inline-block bg-white/20 text-sm px-4 py-2 rounded-full mb-6"
-        >
-          Get Started with Credvera
-        </span>
+    <!-- HERO SECTION -->
+    <section class="bg-[#006F68] text-white py-20 px-[4rem]">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <!-- Left -->
+        <div>
+          <span class="bg-teal-600 px-4 py-1 rounded-full text-sm">
+            Get Started with Credvera
+          </span>
 
-        <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
-          Smarter, Easier <br />
-          Borrowing and <br />
-          Lending
-        </h1>
-
-        <p class="text-gray-200 mb-8 max-w-md">
-          Discover a more efficient and user-friendly approach to borrowing or
-          lending money, created to simplify and enhance your financial
-          transactions.
-        </p>
-
-        <!-- Store Buttons -->
-        <div class="flex gap-4">
-          <button class="bg-black px-5 py-3 rounded-lg flex items-center gap-3">
-            <img src="./assets/images/Group (1).png" alt="" />
-          </button>
-
-          <button
-            class="bg-white text-black px-5 py-3 rounded-lg flex items-center gap-3"
-          >
-            <img src="assets/images/Group (2).png" alt="" />
-          </button>
-        </div>
-      </div>
-
-      <!-- Right Content -->
-      <div class="relative flex justify-center">
-        <!-- Main Image -->
-        <img
-          src="./assets/images/Group 35.png"
-          class="rounded-2xl w-[400px] shadow-2xl relative z-10"
-        />
-      </div>
-    </section>
-
-    <!-- Second section  -->
-    <section
-      class="flex justify-between px-[9.5rem] pt-[8.1rem] pb-[12.8rem] bg-white"
-    >
-      <!-- left content  -->
-      <div>
-        <button
-          class="bg-[#EEF9F8] text-[#00A69C] border-2 border-2-[#AAE1DE] text-[1rem] py-[0.5rem] px-[1rem] rounded-[3rem]"
-        >
-          I need Loan
-        </button>
-
-        <div class="gap-[0.8rem] mt-[1.3rem] mb-[2.8rem]">
-          <h1 class="text-[3rem] text-[#141316] font-bold">
-            Get Loans to fuel your <br />
-            goals
+          <h1 class="text-5xl font-bold mt-6 leading-tight">
+            Smarter, Easier <br />
+            Borrowing and <br />Lending
           </h1>
 
-          <h5 class="text-[1.1rem] text-[#626264] mt-[0.8rem]">
+          <p class="mt-6 text-[#FFFFFF]">
             Discover a more efficient and user-friendly approach to <br />
-            borrowing or lending money, created to simplify and <br />
-            enhance your financial transactions.
-          </h5>
+            borrowing or lending money, created to simplify and enhance <br />
+            your financial transactions.
+          </p>
+
+          <div class="flex gap-4 mt-8 h-12">
+            <img src="./assets/icons/Group (2).png" class="" />
+            <img src="./assets/icons/Group (1).png" class="" />
+          </div>
         </div>
 
-        <button
-          class="bg-[#00A69C] text-[#FFFFFF] py-[1rem] px-[3.2rem] rounded-[0.5rem]"
-        >
-          Download App
-        </button>
-      </div>
-
-      <!-- Right content  -->
-
-      <div>
-       <img src="./assets/images/Frame 34001.png" class=" h-[25rem] w-[25rem] object-cover" alt="">
+        <!-- Right Image -->
+        <div class="relative">
+          <img
+            src="./assets/images/Rectangle 98 (1).png"
+            class="h-[25rem] w-[27rem] object-cover"
+            class="rounded-xl shadow-xl"
           />
-         
+
+          <!-- Floating Card 1 -->
+          <div
+            class="absolute -top-6 -left-6 bg-white text-black p-4 rounded-xl shadow-lg w-44"
+          >
+            <img
+              src="./assets/icons/Frame 33996.png"
+              class="h-7 w-8 object-cover"
+              alt=""
+            />
+            <p class="text-sm text-[#006F68]">Loan Application</p>
+            <h3 class="font-bold text-lg">₦500,000</h3>
+            <p class="text-xs text-gray-400">5% interest rate</p>
+          </div>
+
+          <!-- Floating Card 2 -->
+          <div
+            class="absolute -bottom-0 right-12 bg-white text-black p-4 rounded-xl shadow-lg w-48"
+          >
+            <img
+              src="./assets/icons/document-validation.png"
+              class="h-7 w-8 object-cover"
+              alt=""
+            />
+            <p class="text-sm text-[#EE4266]">Offer Submitted</p>
+            <h3 class="font-bold text-lg">₦150,000</h3>
+            <p class="text-xs text-gray-400">
+              5% interest rate / 6 month tenure
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Third section  -->
-    <section class="flex justify-between px-[9.5rem] pt-[8.1rem] pb-[12.8rem] bg-white">
-      <!-- left content  -->
+    <!-- LOAN SECTION -->
+    <section class="py-24 bg-gray-100 py-20 px-[4rem]">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div>
+          <span
+            class="text-teal-600 border border-teal-600 px-4 py-1 rounded-full text-sm"
+          >
+            I need Loan
+          </span>
 
-      <div>
-        <img src="./assets/images/Frame 34002.png" class="h-[25rem] w-[25rem] object-cover" alt="">
+          <h2 class="text-4xl font-bold mt-6">Get Loans to fuel your goals</h2>
 
-        <div
-          class="flex gap-[0.5rem] bg-[#FFFFFF] py-[1rem] px-[1.4rem] rounded-[1rem] max-w-[24rem] absolute top-[147rem] left-[16rem]"
-        >
-         
-          
-        </div>
-      </div>
-
-      <!-- Right content  -->
-      <div>
-        <button
-          class="bg-[#EEF9F8] text-[#00A69C] border-2 border-2-[#AAE1DE] text-[1rem] py-[0.5rem] px-[1rem] rounded-[3rem]"
-        >
-          I want to invest
-        </button>
-
-        <div class="gap-[0.8rem] mt-[1.3rem] mb-[2.8rem]">
-          <h1 class="text-[3rem] text-[#141316] font-bold">
-            Invest and earn profit <br />
-            by giving out loans
-          </h1>
-
-          <h5 class="text-[1.1rem] text-[#626264] mt-[0.8rem]">
+          <p class="text-gray-600 mt-6">
             Discover a more efficient and user-friendly approach to <br />
             borrowing or lending money, created to simplify and <br />
             enhance your financial transactions.
-          </h5>
+          </p>
+
+          <button class="mt-8 bg-[#00A69C] text-white px-6 py-3 rounded-lg">
+            Download App
+          </button>
         </div>
 
-        <button
-          class="bg-[#00A69C] text-[#FFFFFF] py-[1rem] px-[3.2rem] rounded-[0.5rem]"
-        >
-          Download App
-        </button>
+        <div class="relative">
+          <img
+            src="./assets/images/Rectangle 99.png"
+            class="rounded-xl shadow-lg object-cover h-[25rem] w-[27rem]"
+          />
+
+          <div
+            class="absolute bottom-4 left-6 bg-white shadow-md p-4 rounded-lg text-sm flex items-center gap-2"
+          >
+            <img
+              src="./assets/icons/lady icon.png"
+              class="h-7 w-8 object-cover"
+              alt=""
+            />
+            <div>
+              <p class="font-semibold text-red-500 text-sm">
+                Transaction Successful
+              </p>
+              <p class="text-sm">You have just apply for a loan of N500,000</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- INVEST SECTION -->
+    <section class="py-24 bg-gray-100 py-20 px-[4rem]">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div class="relative">
+          <img
+            src="./assets/images/Rectangle 100.png"
+            class="rounded-xl shadow lg object-cover h-[25rem] w-[27rem]"
+          />
+
+          <div
+            class="absolute bottom-4 left-6 bg-white shadow-md p-4 rounded-lg text-sm flex items-center gap-2"
+          >
+            <img
+              src="./assets/icons/guy icon.png"
+              class="h-7 w-8 object-cover"
+              alt=""
+            />
+            <div>
+              <p class="font-semibold text-purple-600">
+                Transaction Successful
+              </p>
+              <p>Your loan investment has been made successfully!</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <span
+            class="text-teal-600 border border-teal-600 px-4 py-1 rounded-full text-sm"
+          >
+            I want to invest
+          </span>
+
+          <h2 class="text-4xl font-bold mt-6">
+            Invest and earn profit by giving out loans
+          </h2>
+
+          <p class="text-gray-600 mt-6">
+            Discover a more efficient and user-friendly approach to borrowing or
+            lending money, created to simplify and enhance your financial
+            transactions.
+          </p>
+
+          <button class="mt-8 bg-[#00A69C] text-white px-6 py-3 rounded-lg">
+            Download App
+          </button>
+        </div>
+      </div>
+    </section>
+    .
+    <!-- Borrower Features  -->
+    <section class="bg-gray-50 py-20 px-[4rem]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-14">
+          <span
+            class="bg-teal-100 text-teal-600 px-4 py-1 rounded-full text-sm font-medium"
+          >
+            Borrower Features
+          </span>
+
+          <h2 class="text-4xl font-bold mt-4">
+            Our Features Makes <br />
+            Getting loan Easy
+          </h2>
+        </div>
+
+        <!-- Grid -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch"
+        >
+          <!-- Card -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm">
+            <div
+              class="w-12 h-12 bg-teal-100 text-teal-600 flex items-center justify-center rounded-xl mb-4"
+            >
+              <img src="./assets/icons/card.png" alt="" />
+            </div>
+
+            <h3 class="text-lg font-semibold mb-2">Easy Repayment Scheme</h3>
+
+            <p class="text-gray-500 text-sm">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+
+          <!-- Phone Image -->
+          <div
+            class="bg-white rounded-2xl p-6 flex justify-center items-center shadow-sm"
+          >
+            <img
+              src="./assets/images/iPhone 14 Pro.png"
+              class="max-h-[360px]"
+            />
+          </div>
+
+          <!-- Card -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm">
+            <div
+              class="w-12 h-12 bg-teal-100 text-teal-600 flex items-center justify-center rounded-xl mb-4"
+            >
+              <img src="./assets/icons/menu t.png" alt="" />
+            </div>
+
+            <h3 class="text-lg font-semibold mb-2">
+              Loan Application with ease
+            </h3>
+
+            <p class="text-gray-500 text-sm">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+
+          <!-- Highlight Card -->
+          <div class="bg-teal-600 text-white rounded-2xl p-8">
+            <div
+              class="w-12 h-12 bg-white text-teal-600 flex items-center justify-center rounded-xl mb-4"
+            >
+              <img src="./assets/icons/hands.png" alt="" />
+            </div>
+
+            <h3 class="text-lg font-semibold mb-2">Negotiate loan Offer</h3>
+
+            <p class="text-sm text-teal-100">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm">
+            <div
+              class="w-12 h-12 bg-teal-100 text-teal-600 flex items-center justify-center rounded-xl mb-4"
+            >
+              <img src="./assets/icons/lock.png" alt="" />
+            </div>
+
+            <h3 class="text-lg font-semibold mb-2">Easy to Use Wallet</h3>
+
+            <p class="text-gray-500 text-sm">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+
+          <!-- Image -->
+          <div class="rounded-2xl overflow-hidden">
+            <img
+              src="./assets/images/Frame 33967 (2).png"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- investor Feature  -->
+    <section class="py-20 px-[4rem]">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Heading -->
+        <div class="text-center mb-14">
+          <span
+            class="text-pink-500 bg-pink-100 px-4 py-1 rounded-full text-sm"
+          >
+            Investor Features
+          </span>
+
+          <h2 class="text-4xl font-bold mt-4">
+            Our features will help you in <br />
+            giving out loans with ease
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Highlight Card -->
+          <div class="bg-[#EE4266] text-white p-8 rounded-2xl">
+            <div class="w-10 h-10 bg-white/30 rounded-lg mb-4">
+              <img src="./assets/icons/Frame 33969.png" alt="" />
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Keep Track of loans</h3>
+            <p class="text-sm opacity-90">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div class="bg-pink-50 p-8 rounded-2xl">
+            <div class="w-10 h-10 bg-pink-500 rounded-lg mb-4">
+              <img src="./assets/icons/Frame 33970.png" alt="" />
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Solid repayment system</h3>
+            <p class="text-gray-500 text-sm">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+
+          <!-- Image -->
+          <div>
+            <img
+              src="./assets/images/Frame 33967.png"
+              class="rounded-2xl object-cover h-full w-full"
+            />
+          </div>
+
+          <!-- Phone -->
+          <div
+            class="bg-pink-50 rounded-2xl flex items-center justify-center p-6"
+          >
+            <img src="./assets/icons/Body.png" class="h-72 object-contain" />
+          </div>
+
+          <!-- Card -->
+          <div class="bg-pink-50 p-8 rounded-2xl">
+            <div class="w-10 h-10 bg-pink-500 rounded-lg mb-4">
+              <img src="./assets/icons/Frame 33966 (10).png" alt="" />
+            </div>
+            <h3 class="font-semibold text-lg mb-2">
+              Give Loan and earn profit
+            </h3>
+            <p class="text-gray-500 text-sm">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+
+          <!-- Card -->
+          <div class="bg-pink-50 p-8 rounded-2xl">
+            <div class="w-10 h-10 bg-pink-500 rounded-lg mb-4">
+              <img src="./assets/icons/Frame 33966 (10).png" alt="" />
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Easy to Use Wallet</h3>
+            <p class="text-gray-500 text-sm">
+              Lorem ipsum dolor sit amet consectetur. <br />
+              Neque enim non cras sed semper at. Vel <br />
+              dolor adipiscing non eu eget eget sit quam <br />
+              sed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-gray-100 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div
+          class="bg-teal-800 rounded-2xl grid md:grid-cols-2 items-center p-10 gap-10"
+        >
+          <!-- Phone Image -->
+          <div class="flex justify-center md:justify-start ml-12">
+            <img
+              src="./assets/images/Body (2).png"
+              alt="mobile app"
+              class="w-64 -mb-22"
+            />
+          </div>
+
+          <!-- Text Content -->
+          <div class="text-white space-y-6">
+            <h2 class="text-3xl md:text-4xl font-bold">
+              Download the Credvera <br />
+              App Today!
+            </h2>
+
+            <div class="flex flex-wrap gap-4">
+              <img src="./assets/images/Group (3).png" class="h-12" alt="" />
+              <img src="./assets/icons/Group (1).png" class="h-12" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-teal-900 text-white py-12 px-[4rem]">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+        <!-- Logo + Text -->
+        <div class="space-y-6">
+          <img
+            src="./assets/icons/Frame 24.png"
+            class="object-cover h-8 w-15"
+            alt=""
+          />
+
+          <p class="text-sm text-gray-300 leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur. Neque enim non cras sed
+            semper at. Vel dolor adipiscing non eu eget sit quam sed.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="font-semibold mb-4">Quick Links</h3>
+
+          <ul class="space-y-3 text-gray-300 text-sm">
+            <li><a href="#" class="hover:text-white">Features</a></li>
+            <li><a href="#" class="hover:text-white">Investors</a></li>
+            <li><a href="#" class="hover:text-white">Borrower</a></li>
+            <li><a href="#" class="hover:text-white">Testimonials</a></li>
+            <li><a href="#" class="hover:text-white">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h3 class="font-semibold mb-4">Contact Us</h3>
+
+          <ul class="space-y-3 text-gray-300 text-sm">
+            <li>Facebook</li>
+            <li>Instagram</li>
+            <li>X (Twitter)</li>
+            <li>LinkedIn</li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h3 class="text-xl font-semibold mb-4">
+            Subscribe to our Newsletter
+          </h3>
+
+          <div class="space-y-4">
+            <input
+              type="email"
+              placeholder="Enter email address"
+              class="w-full px-4 py-3 rounded-lg bg-transparent border border-teal-500 placeholder-gray-400 focus:outline-none"
+            />
+
+            <button
+              class="w-full bg-[#00A69C] hover:bg-teal-400 transition py-3 rounded-lg font-semibold"
+            >
+              Sign me up!
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-teal-700 mt-12 pt-6">
+        <div
+          class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between text-sm text-gray-300"
+        >
+          <p>© Copyright. Credvera 2024</p>
+
+          <div class="space-x-6">
+            <a href="#">Term of Use</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
